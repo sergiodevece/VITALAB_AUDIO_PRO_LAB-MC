@@ -1,0 +1,6 @@
+build*/
+ref-*/
+delivery/
+.DS_Store
+*.dSYM
+*.log
